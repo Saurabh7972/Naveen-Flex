@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --surface-page: #ffffff;
+  --surface-ice: #f4f7fc;
+  --surface-card: #ffffff;
+  --surface-navy: #0d1b36;
+  --surface-navy-elevated: #15294f;
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+  --border-subtle: #e1e8f2;
+  --accent-cobalt: #2563eb;
+  --accent-ice: #cfe1ff;
+  --whatsapp: #1fa855;
+}
+
+@theme inline {
+  --color-background: var(--surface-page);
+  --color-foreground: var(--ink-primary);
+  --font-sans: "DM Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface-page);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Architectural cobalt blueprint dot-grid for hero */
+.bg-cobalt-grid {
+  background-color: #f4f7fc;
+  background-image:
+    radial-gradient(circle at 82% 24%, rgba(37, 99, 235, 0.08) 0%, transparent 52%),
+    radial-gradient(rgba(13, 27, 54, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+}
+
+.bg-navy-contours {
+  background-color: #0d1b36;
+  background-image:
+    radial-gradient(circle at 12% 82%, rgba(37, 99, 235, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 88% 18%, rgba(207, 225, 255, 0.1) 0%, transparent 40%);
+}
